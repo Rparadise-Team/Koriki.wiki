@@ -1,0 +1,15 @@
+* [Home](https://github.com/Rparadise-Team/Koriki/wiki)
+* English
+    * [Introduction](https://github.com/Rparadise-Team/Koriki/wiki/En:-00.-Introduction)
+    * [Install & Upgrade](https://github.com/Rparadise-Team/Koriki/wiki/En:-01.-Install-&-Upgrade)
+    * [Content installation](https://github.com/Rparadise-Team/Koriki/wiki/En:-02.-Content-installation)
+    * [Controls & Settings](https://github.com/Rparadise-Team/Koriki/wiki/En:-03.-Controls-&-Settings)
+    * [Problem solving](https://github.com/Rparadise-Team/Koriki/wiki/En:-04.-Problem-solving)
+    * [FAQ](https://github.com/Rparadise-Team/Koriki/wiki/En:-05.-FAQ)
+* Español
+    * [Introducción](https://github.com/Rparadise-Team/Koriki/wiki/Es:-00.-Introducci%C3%B3n)
+    * [Instalación y Actualización](https://github.com/Rparadise-Team/Koriki/wiki/Es:-01.-Instalaci%C3%B3n-y-Actualizaci%C3%B3n)
+    * [Instalación de contenidos](https://github.com/Rparadise-Team/Koriki/wiki/Es:-02.-Instalaci%C3%B3n-de-contenidos)
+    * [Controles y Ajustes](https://github.com/Rparadise-Team/Koriki/wiki/Es:-03.-Controles-y-Ajustes)
+    * [Solución de problemas](https://github.com/Rparadise-Team/Koriki/wiki/Es:-04.-Soluci%C3%B3n-de-problemas)
+    * [FAQ](https://github.com/Rparadise-Team/Koriki/wiki/Es:-05.-FAQ)
