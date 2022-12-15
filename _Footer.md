@@ -1,0 +1,1 @@
+Koriki's developers are not native English speakers. Feel free to create an issue if you spot a grammar or style error in the wiki.
